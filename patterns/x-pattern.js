@@ -1,4 +1,4 @@
-const n = 5;
+const n = 11;
 
 for (let i = 1; i <= n; i++) {
   for (let j = 1; j <= n; j++) {
@@ -11,3 +11,4 @@ for (let i = 1; i <= n; i++) {
 
   console.log(' ');
 }
+//for only odd number
